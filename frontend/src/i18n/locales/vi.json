@@ -1,0 +1,30 @@
+{
+    "title": " Mastra Real-time Voice AI Demo",
+    "subtitle": "Tạo bài thuyết trình trong khi trò chuyện với AI bằng giọng nói. (Phiên bản Alpha để demo)",
+    "startRecording": " Bắt đầu nhập giọng nói",
+    "stopRecording": "🛑 Dừng ghi âm",
+    "voiceDetection": "Phát hiện giọng nói",
+    "active": "Đang hoạt động",
+    "waiting": "Đang chờ",
+    "startVoiceInput": "Vui lòng bắt đầu nhập giọng nói",
+    "aiResponse": "Phản hồi AI:",
+    "generatingResponse": "Đang tạo phản hồi...",
+    "status": "Trạng thái",
+    "receiving": "Đang nhận",
+    "completed": "Hoàn thành",
+    "progressRate": "Tỷ lệ tiến độ",
+    "errorPrefix": "Lỗi:",
+    "contentFilterIssue": "Về các vấn đề bộ lọc nội dung với ngôn ngữ không phải tiếng Anh",
+    "detailInfo": "Thông tin chi tiết",
+    "responseId": "ID phản hồi:",
+    "statusDetailsType": "Loại chi tiết trạng thái:",
+    "statusDetailsReason": "Lý do chi tiết trạng thái:",
+    "notAvailable": "Không có",
+    "language": "Ngôn ngữ",
+    "languages": {
+        "ja": "日本語",
+        "en": "English",
+        "ko": "한국어",
+        "vi": "Tiếng Việt"
+    }
+}

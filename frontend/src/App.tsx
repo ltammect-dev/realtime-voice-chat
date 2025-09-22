@@ -389,7 +389,7 @@ function App() {
             return (
                 <div className="response-area">
                     <div className="response-placeholder">
-                        <div className="placeholder-icon">🎤</div>
+                        <div className="placeholder-icon"></div>
                         <p>{t("startVoiceInput")}</p>
                     </div>
                 </div>
@@ -417,8 +417,8 @@ function App() {
                                 {playingResponse.status === "speaking"
                                     ? t("receiving")
                                     : playingResponse.status === "completed" || playingResponse.status === "cancelled"
-                                    ? t("completed")
-                                    : playingResponse.status}
+                                        ? t("completed")
+                                        : playingResponse.status}
                             </span>
                         </div>
                         <div className="status-item">
@@ -484,12 +484,10 @@ function App() {
                 <div className="language-selector">
                     <label>{t("language")}: </label>
                     <select value={i18n.language} onChange={(e) => i18n.changeLanguage(e.target.value)}>
-                        <option value="ja">{t("languages.ja")}</option>
+                        <option value="vi">{t("languages.vi")}</option>
                         <option value="en">{t("languages.en")}</option>
-                        <option value="zh">{t("languages.zh")}</option>
+                        <option value="ja">{t("languages.ja")}</option>
                         <option value="ko">{t("languages.ko")}</option>
-                        <option value="es">{t("languages.es")}</option>
-                        <option value="ru">{t("languages.ru")}</option>
                     </select>
                 </div>
             </div>

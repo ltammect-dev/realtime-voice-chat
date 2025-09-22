@@ -1,7 +1,7 @@
 {
-  "title": "🎤 Mastra リアルタイム音声AI デモ",
+  "title": " Mastra リアルタイム音声AI デモ",
   "subtitle": "音声でAIと対話しながらプレゼンテーション作成ができます。（デモ用アルファ版です）",
-  "startRecording": "🎤 音声入力開始",
+  "startRecording": " 音声入力開始",
   "stopRecording": "🛑 録音停止",
   "voiceDetection": "音声検出",
   "active": "アクティブ",
@@ -24,9 +24,7 @@
   "languages": {
     "ja": "日本語",
     "en": "English",
-    "zh": "中文",
     "ko": "한국어",
-    "es": "Español",
-    "ru": "Русский"
+    "vi": "Tiếng Việt"
   }
-} 
+}
